@@ -1,8 +1,8 @@
 {
   "version": "7.0.1",
-  "build": "202612251132",
-  "build_date": "25/12/2026 11:32:48",
+  "build": "202612251148",
+  "build_date": "25/12/2026 11:48:33",
   "installer_url": "https://github.com/dominicmicky9-debug/smart-xrays/raw/main/SmartX-RAYS_HiWiN_V-7.0.1_Setup.exe",
   "exe_url": "https://github.com/dominicmicky9-debug/smart-xrays/raw/main/HiwinXray.exe",
-  "notes": "Smart X-RAYS Version 7.0.1 (25/12/2026 11:32:48)"
+  "notes": "Smart X-RAYS Version 7.0.1 (25/12/2026 11:48:33)"
 }
