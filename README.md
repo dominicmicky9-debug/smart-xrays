@@ -1,4 +1,4 @@
-# Smart X-RAYS Version 7.0.1 (HIWIN / Smart HI7 Radiology Module)
+# Smart X-Ray Version 7.0.4 (HIWIN / Smart HI7 Radiology Module)
 
 ระบบงานรังสีวิทยา (**Radiology Information System - RIS**) สำหรับโรงพยาบาลที่ใช้ระบบ **HIWIN / Smart HI7** พัฒนาด้วย C# (.NET Framework 4.x WinForms) เพื่อทดแทนและยกระดับโมดูล X-Ray เดิม (FoxPro-9) ให้รวดเร็ว น้ำหนักเบา ใช้งานผ่านคีย์บอร์ดได้เต็มรูปแบบ และรองรับการสแกน QR Code จากใบคิวผู้ป่วยได้ทันที
 
@@ -52,7 +52,7 @@
 
 ## การติดตั้งและอัพเดทอัตโนมัติ (Installation & Auto-Update)
 
-1. **ติดตั้งครั้งแรก**: รันไฟล์ติดตั้ง `SmartX-RAYS_HiWiN_V-7.0.1_Setup.exe` (ติดตั้งที่ `C:\Program Files\Smart X-RAYS\`)
+1. **ติดตั้งครั้งแรก**: รันไฟล์ติดตั้ง `Smart_X-Ray_HiWiN_V-7.0.4_setup.exe` (ติดตั้งที่ `C:\Program Files\Smart X-Ray\`)
 2. **ตั้งค่าเบื้องต้น**: เข้าเมนู **จัดการระบบ → ตั้งค่าระบบ (F10)** เพื่อกำหนดการเชื่อมต่อเซิร์ฟเวอร์โรงพยาบาลและระบบ PACS
 3. **การอัพเดทอัตโนมัติ**:
    - โปรแกรมจะตรวจสอบเวอร์ชันใหม่ให้อัตโนมัติตอนเปิดโปรแกรม และตรวจสอบซ้ำในพื้นหลังทุกๆ **6 ชั่วโมง (วันละ 4 ครั้ง)**
